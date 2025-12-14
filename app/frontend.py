@@ -116,8 +116,8 @@ st.sidebar.markdown("---")
 st.sidebar.header("👨‍💻 Developer Info")
 
 st.sidebar.markdown("""
-**Developed by:** Joseph Thuo  
-**Role:** Senior Data Scientist  
+**Developed by:** Eugene Kibe  
+**Role:** Data Scientist  
 **Specialization:** Machine Learning & web development
 
 **Contact & Portfolio:**
@@ -125,9 +125,9 @@ st.sidebar.markdown("""
 
 st.sidebar.markdown("""
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit-blue)](http://my-portfolio-3wrw.onrender.com)
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Connect-blue)](https://www.linkedin.com/in/machariajosepht/)
-[![GitHub](https://img.shields.io/badge/🐙_GitHub-Follow-black)](https://github.com/JinxWycman)
-[![Email](https://img.shields.io/badge/📧_Email-Contact-red)](mailto:machariajoseph1422@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Connect-blue)](https://www.linkedin.com/in/eugene-kibe/)
+[![GitHub](https://img.shields.io/badge/🐙_GitHub-Follow-black)](https://github.com/Eugenekibe)
+[![Email](https://img.shields.io/badge/📧_Email-Contact-red)](mailto:eugenekibe30@gmail.com)
 """)
 
 # ... your existing sidebar code below continues ...
@@ -333,5 +333,5 @@ else:
 st.markdown("---")
 st.caption("""
 **🇰🇪 Kenyan Loan Default Prediction System**  
-*Developed by Joseph Thuo Macharia*
+*Developed by Eugene Murimi Kibe *
 """)
